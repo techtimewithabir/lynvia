@@ -1,0 +1,26 @@
+# Toolchains & build output
+toolchain/
+windows/build/
+android/build-manual/
+release/
+dist/
+*.apk
+*.exe
+
+# Signing keys & secrets — never commit
+*.keystore
+*.jks
+*.key
+.env
+.env.*
+
+# Python / Java caches
+__pycache__/
+*.pyc
+*.class
+
+# Logs & local state
+*.log
+logs/
+.DS_Store
+Thumbs.db
